@@ -1,0 +1,4 @@
+pandas==2.3.3
+reportlab==4.4.9
+pypdf==6.21.4
+Pillow>=11.0

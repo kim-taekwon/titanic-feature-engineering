@@ -1,0 +1,73 @@
+{
+  "final": {
+    "key": "A-Ordinal|RandomForest",
+    "experiment": "A-Ordinal",
+    "model": "RandomForest",
+    "features": 11,
+    "accuracy": 0.8156424581005587,
+    "precision": 0.8214285714285714,
+    "recall": 0.6666666666666666,
+    "f1": 0.736,
+    "roc_auc": 0.844532279314888
+  },
+  "winner": {
+    "key": "A-Ordinal|RandomForest",
+    "cv_roc_auc": 0.8816396593943615
+  },
+  "tuning": [
+    {
+      "experiment": "Tuned",
+      "source_experiment": "A-MinMax",
+      "model": "LogisticRegression",
+      "cv_roc_auc": 0.856922609058189,
+      "sd_roc_auc": 0.021897803672736044,
+      "train_roc_auc": 0.8648571066589399,
+      "params": {
+        "model__C": 1.0,
+        "model__class_weight": "balanced"
+      },
+      "candidates": 6
+    },
+    {
+      "experiment": "Tuned",
+      "source_experiment": "A-Ordinal",
+      "model": "RandomForest",
+      "cv_roc_auc": 0.8811525653610293,
+      "sd_roc_auc": 0.01814542758719942,
+      "train_roc_auc": 0.9793380594282446,
+      "params": {
+        "model__max_depth": 8,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 1
+      },
+      "candidates": 12
+    }
+  ],
+  "auc_bootstrap_ci": [
+    0.7707854941132846,
+    0.9087452755647215
+  ],
+  "confusion_matrix": [
+    [
+      100,
+      10
+    ],
+    [
+      23,
+      46
+    ]
+  ],
+  "selected_top8": [
+    "sex_female",
+    "sex_male",
+    "pclass",
+    "fare",
+    "fare_per_person",
+    "is_alone",
+    "embarked_C",
+    "embarked_S"
+  ],
+  "seconds": 99.39,
+  "completed_utc": "2026-12-05T03:19:06.921433+00:00",
+  "note": "Bootstrap CI conditions on the fitted model; it does not capture retraining uncertainty."
+}

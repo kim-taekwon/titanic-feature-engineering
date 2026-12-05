@@ -1,0 +1,13 @@
+experiment,imputation,encoding,scaling,selection,engineered
+Base,none,none,none,False,False
+Exp-1,mean,onehot,standard,False,True
+Exp-2,median,ordinal,minmax,True,True
+Exp-3,most_frequent,onehot,robust,True,True
+A-Median,median,onehot,standard,False,True
+A-Mode,most_frequent,onehot,standard,False,True
+A-Ordinal,mean,ordinal,standard,False,True
+A-NoScale,mean,onehot,none,False,True
+A-MinMax,mean,onehot,minmax,False,True
+A-Robust,mean,onehot,robust,False,True
+A-Select8,mean,onehot,standard,True,True
+A-NoDerived,mean,onehot,standard,False,False

@@ -1,0 +1,66 @@
+{
+  "dataset": "Titanic (seaborn mirror)",
+  "dataset_url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/a29a0141d20e156043ec257a64c8de3b3a03fd6e/titanic.csv",
+  "source_commit": "a29a0141d20e156043ec257a64c8de3b3a03fd6e",
+  "sha256": "81787d320d7f7b03df935e91de8bd19e11d45c5bbcab86ef4d4a76dc91b7d4f2",
+  "raw_shape": [
+    891,
+    15
+  ],
+  "modeling_shape": [
+    891,
+    8
+  ],
+  "target": "survived",
+  "target_counts": {
+    "0": 549,
+    "1": 342
+  },
+  "raw_features": [
+    "pclass",
+    "sex",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "embarked"
+  ],
+  "train_rows": 712,
+  "test_rows": 179,
+  "train_target": {
+    "0": 439,
+    "1": 273
+  },
+  "test_target": {
+    "0": 110,
+    "1": 69
+  },
+  "seed": 42,
+  "cv_folds": 5,
+  "generated_utc": "2026-12-05T03:17:29.951298+00:00",
+  "python": "3.13.9",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "seaborn": "0.13.2",
+    "matplotlib": "3.10.6"
+  },
+  "raw_missing": {
+    "survived": 0,
+    "pclass": 0,
+    "sex": 0,
+    "age": 177,
+    "sibsp": 0,
+    "parch": 0,
+    "fare": 0,
+    "embarked": 2,
+    "class": 0,
+    "who": 0,
+    "adult_male": 0,
+    "deck": 688,
+    "embark_town": 2,
+    "alive": 0,
+    "alone": 0
+  }
+}

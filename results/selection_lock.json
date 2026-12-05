@@ -1,0 +1,38 @@
+{
+  "winner": {
+    "key": "A-Ordinal|RandomForest",
+    "cv_roc_auc": 0.8816396593943615
+  },
+  "tuning": [
+    {
+      "experiment": "Tuned",
+      "source_experiment": "A-MinMax",
+      "model": "LogisticRegression",
+      "cv_roc_auc": 0.856922609058189,
+      "sd_roc_auc": 0.021897803672736044,
+      "train_roc_auc": 0.8648571066589399,
+      "params": {
+        "model__C": 1.0,
+        "model__class_weight": "balanced"
+      },
+      "candidates": 6
+    },
+    {
+      "experiment": "Tuned",
+      "source_experiment": "A-Ordinal",
+      "model": "RandomForest",
+      "cv_roc_auc": 0.8811525653610293,
+      "sd_roc_auc": 0.01814542758719942,
+      "train_roc_auc": 0.9793380594282446,
+      "params": {
+        "model__max_depth": 8,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 1
+      },
+      "candidates": 12
+    }
+  ],
+  "locked_utc": "2026-12-05T03:18:54.250440+00:00",
+  "criterion": "training 5-fold ROC-AUC only",
+  "note": "CV is used for selection, not an unbiased estimate after searching. Test remains held out."
+}

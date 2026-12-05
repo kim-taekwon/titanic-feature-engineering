@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "raw_rows": 891,
+  "train_rows": 712,
+  "test_rows": 179,
+  "base_experiment_model_pairs": 24,
+  "cv_fold_evaluations": 120,
+  "test_model_pairs": 26,
+  "metrics_recomputed": true,
+  "model_reload": true,
+  "missing_and_unseen_category_probe": true,
+  "selected_features": 8,
+  "figures": 6
+}

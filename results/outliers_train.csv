@@ -1,0 +1,5 @@
+column,lower,upper,outliers,observed
+age,-6.0,66.0,6,575
+fare,-26.7605,65.6563,91,712
+sibsp,-1.5,2.5,33,712
+parch,0.0,0.0,170,712
